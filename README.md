@@ -122,7 +122,7 @@ Description: User login page.
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/AsmitPanigrahi/Foodies-F-B.git
+git clone https://github.com/mohit-beep-beep/Foodies-F-B.git
 ```
 
 ### Frontend Setup
